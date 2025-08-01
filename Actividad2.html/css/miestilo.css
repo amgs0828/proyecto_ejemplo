@@ -1,0 +1,35 @@
+h1{
+    color: blue;
+    text-align: center;
+    text-decoration: underline;
+    letter-spacing: normal 20px;
+    word-spacing: 20px;
+    text-transform: uppercase;
+}
+h2{
+    color:skyblue
+    font-family: Arial;
+    font-style: normal;
+    font-weight: 700px;
+    font-size: :100px;
+}
+
+p {
+    color:brown
+}
+
+#parrafouno{
+    color:blueviolet
+}
+
+#parrafodos{
+    color:aqua
+}
+
+.color-texto{
+    color: red
+}
+a:hover{
+    background-color: blue;
+    padding:2p
+}
